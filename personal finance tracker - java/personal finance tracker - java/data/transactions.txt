@@ -1,0 +1,5 @@
+2|Expense|100.00|Food|burger|2025-11-04
+3|Expense|50.00|Transport|Bus fare|2025-11-05
+4|Income|200.00|Freelance|Web design project|2025-11-06
+5|Expense|75.00|Entertainment|Movie tickets|2025-11-07
+6|Expense|120.00|Bills|Electricity bill|2025-11-08
